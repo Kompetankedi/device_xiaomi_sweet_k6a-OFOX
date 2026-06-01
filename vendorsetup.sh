@@ -82,7 +82,7 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	export OF_CLOCK_POS=1
 
 	# Maintainer & Version settings
-	export OF_MAINTAINER="MiDoNaSR"
+	export OF_MAINTAINER="kompetankedi" #forked MiDoNaSR thanks for MiDoNaSR 
 	# export OF_MAINTAINER_AVATAR="$PWD/device/xiaomi/sweet_k6a/addon/avatar.png"
 	export FOX_MAINTAINER_PATCH_VERSION='7'
 
